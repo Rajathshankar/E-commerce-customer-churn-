@@ -11,7 +11,7 @@ This analysis helps to understand customer behavior and identify key factors con
 
 CSV File:
 
-• Name: ecommerce_customer_churn_dataset.csv
+ ecommerce_customer_churn_dataset.csv
 
 Source URL:
 
